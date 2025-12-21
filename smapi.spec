@@ -18,6 +18,7 @@ Patch0:		smapi-20021015-main.patch
 Patch1:		smapi-Makefile.diff
 patch2:		smapi-2.4-rc5.huskymap.patch
 URL:		https://sourceforge.net/projects/husky/
+BuildRequires:	make
 BuildRequires:	huskybse
 
 %description
