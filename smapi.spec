@@ -51,8 +51,8 @@ other Husky-Packages.
 %prep
 %setup -q -n %name
 #% patch0 -p1
-%patch1 -p1
-%patch2 -p1 -b .huskymak
+%patch 1 -p1
+%patch 2 -p1 -b .huskymak
 
 %build
 %make OPTCFLAGS="$RPM_OPT_FLAGS -fPIC -s -c"
